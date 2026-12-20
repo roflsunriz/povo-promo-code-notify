@@ -4,8 +4,8 @@
  */
 
 import { is } from '@electron-toolkit/utils'
-import { IPC_CHANNELS } from '@shared/ipc'
 import { autoUpdater } from 'electron-updater'
+import { IPC_CHANNELS } from '@shared/ipc'
 import { createTraceId, logEvent } from './observability'
 import type { CheckForUpdatesResponse, DownloadProgressInfo, UpdaterEvent } from '@shared/ipc'
 import type { BrowserWindow } from 'electron'

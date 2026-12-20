@@ -1,5 +1,6 @@
 # 調査知見
 
+- 2026-12-20: TypeScript 7.1.2とBun 1.5.0へ移行し、ESLint／PrettierをBunネイティブlint／formatへ置換した。ESLint pluginの互換パッチと、それだけを対象にするtestは依存削除と同時に廃止した。native lint／format・型検査・194件Vitest・build・監査が成功した。
 - `bun audit fix` だけで残るfast-uri/nanoid/sharpは親majorごとのversion-scoped overrideとlockfileを同時更新する。Bun 1.4のlock形式3は1.3系CIで読めないため、実行版とlock形式を揃える。
 - electron-builder配下の旧 `@electron/get` は監査0件だけで安全と判断せず、公式5系への限定移行後にWindows artifact downloadを確認する。
 - asar梱包中に入力fileを変更するとheader sizeと実dataがずれ、別file本文をJSとして読む破損が起きる。梱包中は文書も変更せず、起動前にasar全entryのsize/hashと抽出JS構文をoffline検査する。

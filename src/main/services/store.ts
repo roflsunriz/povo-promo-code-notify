@@ -8,9 +8,9 @@
  * - インポート前の自動バックアップ
  */
 
+import Store from 'electron-store'
 import { INITIAL_STORE_DATA } from '@shared/code'
 import { StoreDataSchema } from '@shared/schemas'
-import Store from 'electron-store'
 import type {
   CreatePromoCodeInput,
   NotificationSettings,

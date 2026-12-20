@@ -5,6 +5,7 @@
 
 import { readFile, writeFile, mkdir } from 'fs/promises'
 import { join } from 'path'
+import { app, dialog, ipcMain, Notification } from 'electron'
 import { IPC_CHANNELS } from '@shared/ipc'
 import {
   CancelCodeRequestSchema,
@@ -21,7 +22,6 @@ import {
   UpdateOrdersRequestSchema
 } from '@shared/ipc-schemas'
 import { omitUndefined } from '@shared/schemas'
-import { app, dialog, ipcMain, Notification } from 'electron'
 import { withTrace } from './observability'
 import {
   getAllCodes,

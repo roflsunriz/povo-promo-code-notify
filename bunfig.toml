@@ -1,0 +1,25 @@
+[lint]
+typeAware = true
+ignorePatterns = ["node_modules/", "out/", "dist/", ".git/", "**/*.d.ts", "e2e/", "test-results/", "playwright-report/", "scripts/"]
+
+[lint.rules]
+"@typescript-eslint/no-explicit-any" = "error"
+"@typescript-eslint/no-floating-promises" = "error"
+"@typescript-eslint/no-unsafe-assignment" = "error"
+"@typescript-eslint/no-unsafe-call" = "error"
+"@typescript-eslint/no-unsafe-member-access" = "error"
+"@typescript-eslint/no-unsafe-return" = "error"
+"@typescript-eslint/consistent-type-imports" = ["error", { prefer = "type-imports" }]
+"@typescript-eslint/no-unused-vars" = ["warn", { argsIgnorePattern = "^_", varsIgnorePattern = "^_" }]
+"import/no-cycle" = "error"
+"import/order" = ["error", { groups = ["builtin", "external", "internal", "parent", "sibling", "index", "type"], "newlines-between" = "never", alphabetize = { order = "asc", caseInsensitive = true } }]
+"no-console" = ["warn", { allow = ["warn", "error"] }]
+eqeqeq = ["error", "always"]
+
+[[lint.overrides]]
+files = ["src/main/**", "src/preload/**", "*.config.js", "*.config.mjs", "*.config.ts", "*.config.mts", "electron.vite.config.ts"]
+rules = { "no-console" = "off", "@typescript-eslint/no-unsafe-assignment" = "off", "@typescript-eslint/no-unsafe-call" = "off", "@typescript-eslint/no-unsafe-member-access" = "off" }
+
+[[lint.overrides]]
+files = ["**/*.test.js", "**/*.test.ts", "**/*.test.tsx"]
+rules = { "@typescript-eslint/no-unsafe-return" = "off" }

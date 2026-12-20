@@ -2,8 +2,8 @@
  * 通知スケジューラーのテスト
  */
 
-import { VALIDITY_DURATIONS } from '@shared/code'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { VALIDITY_DURATIONS } from '@shared/code'
 import type { PromoCode, NotificationSettings } from '@shared/code'
 
 // Electronモジュールをモック
